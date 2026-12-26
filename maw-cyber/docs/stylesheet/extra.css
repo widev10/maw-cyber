@@ -1,0 +1,6 @@
+:root {
+  --md-primary-fg-color:        #0D47A1; /* Biru tua profesional */
+  --md-primary-fg-color--light: #1976D2;
+  --md-primary-fg-color--dark:  #002171;
+  --md-accent-fg-color:         #FFD600; /* Kuning cerah untuk sorotan/hover */
+}

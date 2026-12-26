@@ -1,0 +1,25 @@
+site_name: MAW — Cybersecurity is Easy
+site_description: Personal website & practical cyber security education by MAW
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: blue
+    accent: light amber
+  features:
+    - navigation.tabs
+    - navigation.top
+
+nav:
+  - Tentang MAW: index.md
+  - Pekerjaan & Roadmap: pekerjaan.md
+  - Cybersecurity is Easy:
+      - Mulai di Sini: cyber-easy/index.md
+      - 1. Matematika & Kriptografi: cyber-easy/01-matematika.md
+      - 2. IT Infrastructure: cyber-easy/02-infrastruktur.md
+      - 3. Defense, Offense & GRC: cyber-easy/03-secops-grc.md
+      - 4. Reverse Engineering & Forensics: cyber-easy/04-forensics.md
+
+extra_css:
+  - stylesheet/extra.css
+
